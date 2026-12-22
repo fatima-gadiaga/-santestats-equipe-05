@@ -4,7 +4,7 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 numéros de version selon le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Non publié]
-
+- Ajout d'un seuil clinique nommé pour détecter les hyperglycémies à partir de 126 mg/dL.
 ### Ajouté
 
 ## [0.1.0] - 2026-11-02
