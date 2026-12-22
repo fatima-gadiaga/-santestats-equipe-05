@@ -4,6 +4,7 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 numéros de version selon le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Non publié]
+- Conversion des glycémies g/L vers mg/dL.
 
 ### Ajouté
 
