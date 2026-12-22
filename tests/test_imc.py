@@ -25,4 +25,11 @@ def test_classer_surpoids():
 
 
 def test_classer_obesite():
-    assert classer_imc(32.0) == "Obésité"
+    assert classer_imc(32.0) == "Obésité classe I"
+
+def test_classer_imc_obesite_oms():
+    assert classer_imc(32.0) == "Obésité classe I"
+    assert classer_imc(37.0) == "Obésité classe II"
+    assert classer_imc(42.0) == "Obésité classe III"
+
+
