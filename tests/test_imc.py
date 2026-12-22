@@ -26,3 +26,6 @@ def test_classer_surpoids():
 
 def test_classer_obesite():
     assert classer_imc(32.0) == "Obésité"
+def test_classer_imc_obesite_morbide():
+    assert classer_imc(42.0) == "Obésité morbide"
+
