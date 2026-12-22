@@ -5,6 +5,8 @@ numéros de version selon le [versionnage sémantique](https://semver.org/lang/f
 
 ## [Non publié]
 - Ajout d'un seuil clinique nommé pour détecter les hyperglycémies à partir de 126 mg/dL.
+- Conversion des glycémies g/L vers mg/dL.
+
 ### Ajouté
 
 ## [0.1.0] - 2026-11-02
