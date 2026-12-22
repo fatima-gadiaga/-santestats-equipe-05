@@ -4,7 +4,7 @@ import argparse
 from collections import Counter
 
 from .chargement import Patient, charger_patients
-from .glycemie import convertir_en_mg_dl
+from .glycemie import convertir_en_mg_dl, est_hyperglycemie
 from .imc import calculer_imc, classer_imc
 
 TITRE = "Rapport santestats"
@@ -32,7 +32,7 @@ def construire_rapport(patients: list[Patient]) -> str:
     lignes.append(f"Glycémies converties en mg/dL : {len(glycemies)} / {len(patients)}")
     if non_converties:
         lignes.append(f"  Attention : {non_converties} glycémie(s) dans une unité non prise en charge")
-    n_elevees = sum(1 for g in glycemies if g >= 126)
+    n_elevees = sum(1 for g in glycemies if est_hyperglycemie(g))
     lignes.append(f"Glycémies >= 126 mg/dL : {n_elevees}")
     return "\n".join(lignes)
 
