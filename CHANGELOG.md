@@ -3,7 +3,13 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 numéros de version selon le [versionnage sémantique](https://semver.org/lang/fr/).
 
+<<<<<<< HEAD
 ## Distinction de l'obésité morbide
+=======
+## [Non publié]
+- Ajout d'un seuil clinique nommé pour détecter les hyperglycémies à partir de 126 mg/dL.
+- Conversion des glycémies g/L vers mg/dL.
+>>>>>>> origin/main
 
 ### Ajouté
 
