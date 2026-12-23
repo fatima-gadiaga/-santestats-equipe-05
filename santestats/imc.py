@@ -24,5 +24,3 @@ def classer_imc(imc: float) -> str:
         return "Obésité classe II"
     return "Obésité classe III"
 
-  
-

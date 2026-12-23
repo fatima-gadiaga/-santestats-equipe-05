@@ -4,7 +4,7 @@
 # 1 mmol/L de glucose = 18,016 mg/dL (masse molaire du glucose : 180,16 g/mol).
 FACTEURS_VERS_MG_DL = {
     "mg/dL": 1.0,
-    "mmol/L": 18.016,
+    "mmol/L": 18,
     "g/L": 100.0,
 }
 
