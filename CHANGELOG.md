@@ -3,17 +3,16 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 numéros de version selon le [versionnage sémantique](https://semver.org/lang/fr/).
 
-<<<<<<< HEAD
+
 ## Ajout des classes d'obésité OMS
-=======
-<<<<<<< HEAD
+
+
 ## Distinction de l'obésité morbide
-=======
+
 ## [0.2.0] - <date du jour>
 - Ajout d'un seuil clinique nommé pour détecter les hyperglycémies à partir de 126 mg/dL.
 - Conversion des glycémies g/L vers mg/dL.
->>>>>>> origin/main
->>>>>>> origin/main
+
 
 ### Ajouté
 
