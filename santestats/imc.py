@@ -16,7 +16,7 @@ def classer_imc(imc: float) -> str:
     if imc < 25:
         return "Corpulence normale"
     if imc < 30:
-<<<<<<< HEAD
+
         return "Surpoids"
     if imc < 35:
         return "Obésité classe I"
@@ -24,10 +24,3 @@ def classer_imc(imc: float) -> str:
         return "Obésité classe II"
     return "Obésité classe III"
 
-=======
-        return "Surpoids"  
-    if imc < 40:
-     return "Obésité"
-    return "Obésité morbide"
-    
->>>>>>> origin/main
