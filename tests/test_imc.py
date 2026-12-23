@@ -33,4 +33,3 @@ def test_classer_imc_obesite_oms():
     assert classer_imc(37.0) == "Obésité classe II"
     assert classer_imc(42.0) == "Obésité classe III"
 
-    
